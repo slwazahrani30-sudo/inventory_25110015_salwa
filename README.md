@@ -25,6 +25,6 @@ Proyek praktikum mata kuliah **Praktek Pemrograman WEB II** — Politeknik Bisni
 
 ## Identitas
 
-- Nama: (salwa zahrani sitorus)
-- NIM: (25110015)
+- Nama: salwa zahrani sitorus
+- NIM: 25110015
 - Kelas: TK Grup D
